@@ -21,7 +21,7 @@ body{font:16px system-ui;background:#f4f6f8;color:#203040;margin:0}main{max-widt
 <small>Si attribuisce il voto più alto per cui tutte le soglie sono soddisfatte. Le percentuali non vengono arrotondate prima del confronto. Il voto complessivo usa i punti sommati per livello tra tutti gli obiettivi e mantiene i pesi 50%, 33⅓% e 16⅔%. Il voto per obiettivo usa la stessa griglia. Per calcolare un voto servono domande in tutti e tre i livelli; se manca un livello sono mostrate comunque le percentuali disponibili. I mezzi voti usano soglie intermedie ottenute dalla media delle soglie dei voti interi consecutivi. Il voto minimo è 4. Nessun dato viene inviato online.</small>
 </main><script>
 const $=id=>document.getElementById(id);
-const integerRules=[[10,90,80,75,75],[9,80,75,60,50],[8,70,70,50,0],[7,60,65,25,0],[6,50,60,0,0],[5,35,0,0,0],[4,0,0,0,0]];
+const integerRules=[[10,95,85,80,75],[9,80,75,60,50],[8,70,70,50,0],[7,60,65,25,0],[6,50,60,0,0],[5,35,0,0,0],[4,0,0,0,0]];
 const rules=integerRules.flatMap((r,i)=>i===integerRules.length-1?[r]:[r,r.map((v,j)=>(v+integerRules[i+1][j])/2)]);
 const names=['1 – Base','2 – Intermedio','3 – Avanzato'];
 const fmt=x=>x.toLocaleString('it-IT',{maximumFractionDigits:2});
